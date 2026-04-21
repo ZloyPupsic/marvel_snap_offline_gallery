@@ -24,3 +24,5 @@ The catalog is community-maintained — when Second Dinner drops a new card, it 
 Tested on sample data, not on a real CollectionState.json. The schema matches what Untapped's source expects, but if Second Dinner changes the format you'll get a parse error pointing at the issue (won't silently corrupt).
 
 Post-v1 ideas if you want to extend later: save favorite variants to a wishlist, export owned-variants list as CSV, filter by rarity/series, image lazy-loading on scroll for faster startup.
+
+https://imgur.com/a/G65cWFf
